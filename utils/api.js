@@ -2,7 +2,7 @@
  * API utilities for fetching Studio Ghibli data
  */
 
-const API_BASE_URL = "https://ghibliapi.vercel.app";
+const API_BASE_URL = "https://ghibliapi.dev";
 
 /**
  * Fetch all Studio Ghibli films

@@ -152,8 +152,10 @@ Edit `styles.css` to customize:
 
 Update the `API_BASE_URL` in `utils/api.js`:
 
+‼️Don't use : https://ghibliapi.herokuapp.com
+
 ```javascript
-const API_BASE_URL = "https://ghibliapi.vercel.app";
+const API_BASE_URL = "https://ghibliapi.dev";
 ```
 
 ### Add Features
@@ -204,9 +206,9 @@ This simple routing approach works without any framework or complex router - jus
 
 ## 📚 API Reference
 
-This project uses the [Studio Ghibli API](https://ghibliapi.vercel.app/):
+This project uses the [Studio Ghibli API](https://ghibliapi.dev/):
 
-- **Films Endpoint**: `https://ghibliapi.vercel.app/films`
+- **Films Endpoint**: `https://ghibliapi.dev/films`
 - **Documentation**: [GitHub Repository](https://github.com/janaipakos/ghibliapi)
 
 ### Film Object Structure
@@ -268,7 +270,7 @@ This project is open source and available under the MIT License.
 
 ## 🙏 Acknowledgments
 
-- [Studio Ghibli API](https://ghibliapi.vercel.app/) for providing the data
+- [Studio Ghibli API](https://ghibliapi.dev/) for providing the data
 - Studio Ghibli for creating amazing films
 - Google Fonts for the Lobster and Cabin fonts
 
